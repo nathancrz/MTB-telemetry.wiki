@@ -1,1 +1,3 @@
 ![alttext](https://github.com/Nathancrz/MTB-telemetry/blob/main/testruns/26december/polts26dec/individual%20graph/ax6.svg)
+
+This cloud of dots shows where each dot is located relative to suspensions speed and how much time is spent in each quarter. Ideally the comp-comp and the rebond-rebond quarters are predominent and the cloud has a symetrical shape relative to both axis. It helps set the dampers since it shows the maximum speed of each setting and the correlation between front and rear
