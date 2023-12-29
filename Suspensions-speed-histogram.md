@@ -1,1 +1,1 @@
-![alttext](https://github.com/Nathancrz/MTB-telemetry/blob/main/testruns/26december/polts26dec/individual%20graph/ax5.svg)
+![alttext](https://github.com/Nathancrz/MTB-telemetry/blob/main/testruns/26december/polts26dec/individual%20graph/ax5.png)
